@@ -16,7 +16,7 @@ conditional statements, and randomized damage calculations.
 
 ## Screenshot
 
-![Hero Builder Screenshot](screenshot.png)
+![Hero Builder Screenshot](A5HeroBuilderWorking.png)
 
 ## Discussion Prompt
 
